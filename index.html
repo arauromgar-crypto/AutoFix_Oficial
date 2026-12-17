@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AutoFix Taller Mecánico | Calidad, rapidez y confianza</title>
+  <meta name="description" content="AutoFix, taller mecánico de mantenimiento y reparación para particulares y pequeñas empresas. Pide tu cita online.">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <!-- ============ CABECERA / MENÚ ============ -->
+  <header class="cabecera" id="cabecera">
+    <div class="contenedor barra">
+      <a href="#inicio" class="marca">
+        <img src="img/logo.svg" alt="Logotipo de AutoFix Taller Mecánico" width="46" height="46">
+        <span>Auto<strong>Fix</strong></span>
+      </a>
+      <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="menu" id="menu" aria-label="Navegación principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#nosotros">Sobre nosotros</a>
+        <a href="#digital">Taller digital</a>
+        <a href="#galeria">Galería</a>
+        <a href="#contacto">Contacto</a>
+        <a href="#cita" class="btn btn-rojo btn-menu">Pedir cita</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ 1. INICIO ============ -->
+    <section class="hero" id="inicio">
+      <div class="hero-franja franja-izq"></div>
+      <div class="hero-franja franja-der"></div>
+      <div class="contenedor hero-grid">
+        <div class="hero-texto">
+          <p class="etiqueta">Taller mecánico · Particulares y empresas</p>
+          <h1>Tu vehículo,<br><span class="rojo">en buenas manos</span></h1>
+          <p class="eslogan">Calidad, rapidez y confianza en cada reparación.</p>
+          <p class="presentacion">
+            En <strong>AutoFix</strong> cuidamos de tu coche con atención directa, información clara y seguimiento en cada visita.
+            Experiencia de taller de toda la vida, con herramientas digitales para que no pierdas ni un minuto.
+          </p>
+          <div class="botones">
+            <a href="#cita" class="btn btn-rojo">Reservar cita online</a>
+            <a href="#servicios" class="btn btn-borde">Ver servicios</a>
+          </div>
+          <ul class="datos-rapidos">
+            <li><strong>+4</strong> servicios</li>
+            <li><strong>100%</strong> presupuesto claro</li>
+            <li><strong>24 h</strong> respuesta</li>
+          </ul>
+        </div>
+        <div class="hero-imagen">
+          <img src="img/hero.svg" alt="Mecánico de AutoFix trabajando en un vehículo" width="560" height="460">
+          <div class="sello">
+            <img src="img/logo.svg" alt="" width="110" height="110">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Banda de confianza -->
+    <div class="banda">
+      <div class="contenedor banda-grid">
+        <span>🔧 Mecánica básica</span>
+        <span>⚙️ Mecánica especializada</span>
+        <span>🔍 Revisión automotriz</span>
+        <span>✨ Estética automotriz</span>
+      </div>
+    </div>
+
+    <!-- ============ 2. PRODUCTOS Y SERVICIOS ============ -->
+    <section class="seccion" id="servicios">
+      <div class="contenedor">
+        <div class="titulo">
+          <p class="etiqueta">Productos y servicios</p>
+          <h2>Todo lo que tu coche necesita</h2>
+          <p>Desde el mantenimiento diario hasta las reparaciones más exigentes. Sin sorpresas: te damos el presupuesto antes de empezar.</p>
+        </div>
+
+        <div class="tarjetas">
+          <article class="tarjeta">
+            <div class="icono">🔧</div>
+            <h3>Mecánica básica</h3>
+            <p>Cambio de aceite y filtros, frenos, batería, correas, neumáticos y todo el mantenimiento periódico de tu vehículo.</p>
+            <ul>
+              <li>Aceite y filtros</li>
+              <li>Pastillas y discos de freno</li>
+              <li>Neumáticos y alineación</li>
+            </ul>
+            <a href="#cita" class="enlace">Pedir cita →</a>
+          </article>
+
+          <article class="tarjeta">
+            <div class="icono">⚙️</div>
+            <h3>Mecánica especializada</h3>
+            <p>Diagnóstico de averías, motor, caja de cambios, suspensión, embrague y sistemas electrónicos.</p>
+            <ul>
+              <li>Diagnosis con equipo electrónico</li>
+              <li>Motor y transmisión</li>
+              <li>Suspensión y dirección</li>
+            </ul>
+            <a href="#cita" class="enlace">Pedir cita →</a>
+          </article>
+
+          <article class="tarjeta">
+            <div class="icono">🔍</div>
+            <h3>Revisión automotriz</h3>
+            <p>Revisión completa antes de viajar, de comprar un coche o de pasar la ITV. Informe claro del estado del vehículo.</p>
+            <ul>
+              <li>Revisión de seguridad</li>
+              <li>Preparación para la ITV</li>
+              <li>Informe del estado general</li>
+            </ul>
+            <a href="#cita" class="enlace">Pedir cita →</a>
+          </article>
+
+          <article class="tarjeta">
+            <div class="icono">✨</div>
+            <h3>Estética automotriz</h3>
+            <p>Devuelve el brillo a tu coche: limpieza interior y exterior, pulido y protección de la pintura.</p>
+            <ul>
+              <li>Limpieza interior y exterior</li>
+              <li>Pulido y abrillantado</li>
+              <li>Tratamiento de protección</li>
+            </ul>
+            <a href="#cita" class="enlace">Pedir cita →</a>
+          </article>
+        </div>
+
+        <p class="nota-centro">¿Empresa o flota pequeña? Pregúntanos por nuestras condiciones de mantenimiento periódico.</p>
+      </div>
+    </section>
+
+    <!-- ============ 3. SOBRE NOSOTROS ============ -->
+    <section class="seccion oscura" id="nosotros">
+      <div class="contenedor dos-col">
+        <div>
+          <p class="etiqueta">Sobre nosotros</p>
+          <h2>Un taller cercano, claro y profesional</h2>
+          <p>
+            AutoFix es un taller de mantenimiento y reparación para <strong>particulares y pequeñas empresas</strong>.
+            Nuestro objetivo es que vuelvas a la carretera con confianza, sabiendo en todo momento qué le hacemos a tu coche y por qué.
+          </p>
+          <p>
+            Combinamos la experiencia de un taller tradicional con herramientas digitales: citas online, ficha de cada vehículo,
+            presupuestos en tu móvil y avisos automáticos cuando tu coche está listo.
+          </p>
+
+          <div class="valores">
+            <div><span>🤝</span><strong>Atención directa</strong><small>Hablas con quien repara tu coche.</small></div>
+            <div><span>💬</span><strong>Información clara</strong><small>Sin tecnicismos ni letra pequeña.</small></div>
+            <div><span>📋</span><strong>Seguimiento</strong><small>Historial de cada visita.</small></div>
+            <div><span>💻</span><strong>Herramientas digitales</strong><small>Menos esperas y menos papeleo.</small></div>
+          </div>
+        </div>
+
+        <div class="objetivos">
+          <h3>Qué queremos conseguir</h3>
+          <ol>
+            <li><strong>Centralizar</strong><span>Toda la información del cliente, el vehículo y la reparación en un único lugar.</span></li>
+            <li><strong>Responder antes</strong><span>Confirmaciones y avisos claros sin tener que llamar.</span></li>
+            <li><strong>Ahorrar tiempo</strong><span>Menos tareas administrativas y más tiempo para las reparaciones.</span></li>
+            <li><strong>Decidir con datos</strong><span>Conocer el estado del negocio con información fiable y actualizada.</span></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 4. TALLER DIGITAL ============ -->
+    <section class="seccion" id="digital">
+      <div class="contenedor">
+        <div class="titulo">
+          <p class="etiqueta">Taller digital</p>
+          <h2>Menos papeles, más tiempo para tu coche</h2>
+          <p>Estamos transformando AutoFix para que reservar, aprobar presupuestos y seguir tu reparación sea tan fácil como usar el móvil.</p>
+        </div>
+
+        <div class="pasos">
+          <div class="paso">
+            <span class="num">1</span>
+            <h3>Reserva online</h3>
+            <p>Elige el servicio y la fecha. Recibes confirmación y recordatorio por correo o WhatsApp, y evitamos citas duplicadas.</p>
+          </div>
+          <div class="paso">
+            <span class="num">2</span>
+            <h3>Ficha de tu vehículo</h3>
+            <p>Revisiones, piezas, fotos, facturas y recomendaciones, todo guardado en el historial digital de tu coche.</p>
+          </div>
+          <div class="paso">
+            <span class="num">3</span>
+            <h3>Presupuesto en tu móvil</h3>
+            <p>Presupuesto detallado y aprobación digital antes de empezar. Sin sorpresas y sin firmar papeles.</p>
+          </div>
+          <div class="paso">
+            <span class="num">4</span>
+            <h3>Aviso de entrega</h3>
+            <p>Te avisamos automáticamente cuando tu vehículo está listo, y al terminar te pedimos tu opinión.</p>
+          </div>
+        </div>
+
+        <div class="inventario">
+          <div>
+            <h3>📦 Siempre con el recambio que necesitas</h3>
+            <p>Controlamos las entradas, salidas y el stock mínimo de aceites, filtros, neumáticos y recambios con códigos QR, para reponer a tiempo y no hacerte esperar.</p>
+          </div>
+        </div>
+
+        <h3 class="subtitulo">Cómo vamos a implantarlo</h3>
+        <div class="fases">
+          <div class="fase"><span>Semanas 1–2</span><strong>1. Ordenar</strong><p>Elegir software, digitalizar clientes activos y definir responsables.</p></div>
+          <div class="fase"><span>Semanas 3–6</span><strong>2. Activar</strong><p>Poner en marcha citas, fichas, presupuestos y avisos.</p></div>
+          <div class="fase"><span>Semanas 7–10</span><strong>3. Mejorar</strong><p>Implantar inventario, web, indicadores y formación continua.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ RESERVA DE CITA ============ -->
+    <section class="seccion cita" id="cita">
+      <div class="contenedor dos-col">
+        <div class="cita-texto">
+          <p class="etiqueta etiqueta-clara">Reserva online</p>
+          <h2>Pide tu cita sin llamar</h2>
+          <p>Rellena el formulario y te confirmamos la cita por WhatsApp o correo. Así nos llega la información de tu coche antes de que vengas.</p>
+          <ul class="checks">
+            <li>Confirmación y recordatorio</li>
+            <li>Sin duplicidades ni esperas</li>
+            <li>Datos del vehículo antes de la visita</li>
+          </ul>
+        </div>
+
+        <form class="formulario" id="formCita">
+          <div class="campo">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+          </div>
+          <div class="fila">
+            <div class="campo">
+              <label for="telefono">Teléfono</label>
+              <input type="tel" id="telefono" name="telefono" placeholder="600 000 000" required>
+            </div>
+            <div class="campo">
+              <label for="vehiculo">Vehículo</label>
+              <input type="text" id="vehiculo" name="vehiculo" placeholder="Marca, modelo y año" required>
+            </div>
+          </div>
+          <div class="fila">
+            <div class="campo">
+              <label for="servicio">Servicio</label>
+              <select id="servicio" name="servicio" required>
+                <option value="">Elige un servicio</option>
+                <option>Mecánica básica</option>
+                <option>Mecánica especializada</option>
+                <option>Revisión automotriz</option>
+                <option>Estética automotriz</option>
+              </select>
+            </div>
+            <div class="campo">
+              <label for="fecha">Fecha preferida</label>
+              <input type="date" id="fecha" name="fecha" required>
+            </div>
+          </div>
+          <div class="campo">
+            <label for="motivo">Motivo de la visita</label>
+            <textarea id="motivo" name="motivo" rows="3" placeholder="Cuéntanos qué le pasa a tu coche"></textarea>
+          </div>
+          <button type="submit" class="btn btn-rojo btn-ancho">Enviar solicitud por WhatsApp</button>
+          <p class="aviso">No escribas contraseñas ni datos bancarios. Solo usaremos tus datos para gestionar la cita.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ 5. GALERÍA ============ -->
+    <section class="seccion" id="galeria">
+      <div class="contenedor">
+        <div class="titulo">
+          <p class="etiqueta">Galería</p>
+          <h2>Así trabajamos en AutoFix</h2>
+          <p>Nuestras instalaciones, nuestros servicios y nuestro equipo.</p>
+        </div>
+
+        <div class="galeria">
+          <figure class="g-grande"><img src="img/galeria1.svg" alt="Taller AutoFix por dentro" loading="lazy"><figcaption>Nuestro taller</figcaption></figure>
+          <figure><img src="img/galeria2.svg" alt="Mecánica básica" loading="lazy"><figcaption>Mecánica básica</figcaption></figure>
+          <figure><img src="img/galeria3.svg" alt="Mecánica especializada" loading="lazy"><figcaption>Mecánica especializada</figcaption></figure>
+          <figure><img src="img/galeria4.svg" alt="Revisión automotriz" loading="lazy"><figcaption>Revisión automotriz</figcaption></figure>
+          <figure><img src="img/galeria5.svg" alt="Estética automotriz" loading="lazy"><figcaption>Estética automotriz</figcaption></figure>
+          <figure><img src="img/galeria6.svg" alt="Recepción y atención al cliente" loading="lazy"><figcaption>Atención al cliente</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 6. CONTACTO ============ -->
+    <section class="seccion oscura" id="contacto">
+      <div class="contenedor">
+        <div class="titulo titulo-claro">
+          <p class="etiqueta">Contacto</p>
+          <h2>Hablemos de tu coche</h2>
+          <p>Escríbenos, llámanos o pásate por el taller. Estaremos encantados de atenderte.</p>
+        </div>
+
+        <div class="contacto-grid">
+          <div class="dato"><span>📍</span><h3>Dirección</h3><p>Calle del Engranaje, 12<br>28000 Madrid</p></div>
+          <div class="dato"><span>📞</span><h3>Teléfono</h3><p><a href="tel:+34687834420">(34) 687 834 420</a></p></div>
+          <div class="dato"><span>✉️</span><h3>Correo electrónico</h3><p><a href="mailto:autofix@gmail.com">autofix@gmail.com</a></p></div>
+          <div class="dato"><span>🌐</span><h3>Web</h3><p>www.autofix.com</p></div>
+          <div class="dato"><span>🕒</span><h3>Horario</h3><p>Lunes a viernes: 8:30–14:00 y 16:00–19:30<br>Sábados: 9:00–13:00</p></div>
+          <div class="dato"><span>💬</span><h3>Formas de contacto</h3><p>Teléfono, WhatsApp, correo y cita online.</p></div>
+        </div>
+
+        <div class="botones centro">
+          <a href="https://wa.me/34687834420" class="btn btn-rojo" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+          <a href="tel:+34687834420" class="btn btn-borde">Llamar ahora</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ PIE ============ -->
+  <footer class="pie">
+    <div class="contenedor pie-grid">
+      <div class="marca">
+        <img src="img/logo.svg" alt="Logotipo de AutoFix" width="44" height="44">
+        <span>Auto<strong>Fix</strong> · Taller Mecánico</span>
+      </div>
+      <p>Calidad, rapidez y confianza en cada reparación.</p>
+      <p class="mini">© 2026 AutoFix. Proyecto realizado por Raul Romero Garcia. Empresa ficticia con fines educativos.</p>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/34687834420" class="flotante" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">💬</a>
+
+  <script>
+    // Menú móvil
+    const burger = document.getElementById('burger');
+    const menu = document.getElementById('menu');
+    burger.addEventListener('click', () => {
+      const abierto = menu.classList.toggle('abierto');
+      burger.classList.toggle('activo', abierto);
+      burger.setAttribute('aria-expanded', abierto);
+    });
+    menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      menu.classList.remove('abierto');
+      burger.classList.remove('activo');
+      burger.setAttribute('aria-expanded', 'false');
+    }));
+
+    // Sombra en la cabecera al hacer scroll
+    window.addEventListener('scroll', () => {
+      document.getElementById('cabecera').classList.toggle('scroll', window.scrollY > 20);
+    });
+
+    // Fecha mínima = hoy
+    document.getElementById('fecha').min = new Date().toISOString().split('T')[0];
+
+    // Formulario de cita -> WhatsApp (sin servidor ni base de datos)
+    document.getElementById('formCita').addEventListener('submit', e => {
+      e.preventDefault();
+      const f = e.target;
+      const texto =
+        'Hola AutoFix, quiero pedir cita.%0A' +
+        'Nombre: ' + encodeURIComponent(f.nombre.value) + '%0A' +
+        'Teléfono: ' + encodeURIComponent(f.telefono.value) + '%0A' +
+        'Vehículo: ' + encodeURIComponent(f.vehiculo.value) + '%0A' +
+        'Servicio: ' + encodeURIComponent(f.servicio.value) + '%0A' +
+        'Fecha: ' + encodeURIComponent(f.fecha.value) + '%0A' +
+        'Motivo: ' + encodeURIComponent(f.motivo.value);
+      window.open('https://wa.me/34687834420?text=' + texto, '_blank');
+    });
+
+    // Aparición suave al hacer scroll
+    const io = new IntersectionObserver(entradas => {
+      entradas.forEach(en => { if (en.isIntersecting) { en.target.classList.add('visible'); io.unobserve(en.target); } });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.tarjeta, .paso, .fase, .dato, figure, .objetivos, .valores div').forEach(el => {
+      el.classList.add('aparece'); io.observe(el);
+    });
+  </script>
+</body>
+</html>
